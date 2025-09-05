@@ -4,38 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>5 Real-World Data Projects - Jacobisah Programming Brand</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins&display=swap" rel="stylesheet">
     <style>
-        /* Base styles and resets */
+        /* Reset and Base Styles */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
         
-        :root {
-            --primary: #1C0940;
-            --accent: #52C6CA;
-            --light: #FFFFFF;
-            --dark: #333333;
-        }
-        
         body {
-            font-family: 'Poppins', Arial, sans-serif;
-            color: var(--dark);
+            font-family: 'Poppins', sans-serif;
+            color: #1C0940;
             line-height: 1.6;
-            background-color: var(--light);
+            background-color: #FFFFFF;
         }
         
         h1, h2, h3, h4 {
-            font-family: 'Tahoma', Verdana, sans-serif;
+            font-family: 'Tahoma', sans-serif;
             font-weight: bold;
             margin-bottom: 1rem;
-            color: var(--primary);
         }
         
         .subtitle {
-            font-family: 'Open Sans', Arial, sans-serif;
-            font-weight: 600;
+            font-family: 'Open Sans', sans-serif;
         }
         
         .container {
@@ -47,8 +39,8 @@
         
         .btn {
             display: inline-block;
-            background-color: var(--accent);
-            color: var(--light);
+            background-color: #52C6CA;
+            color: #FFFFFF;
             padding: 12px 30px;
             border-radius: 4px;
             text-decoration: none;
@@ -56,28 +48,17 @@
             transition: all 0.3s ease;
             border: none;
             cursor: pointer;
-            font-family: 'Tahoma', Verdana, sans-serif;
         }
         
         .btn:hover {
             background-color: #3fb0b4;
             transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-        }
-        
-        section {
-            padding: 80px 0;
         }
         
         /* Header Styles */
         header {
-            background-color: var(--primary);
+            background-color: #1C0940;
             padding: 20px 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
         }
         
         .header-container {
@@ -87,72 +68,72 @@
         }
         
         .logo {
-            color: var(--light);
-            font-family: 'Tahoma', Verdana, sans-serif;
+            color: #FFFFFF;
+            font-family: 'Tahoma', sans-serif;
             font-weight: bold;
             font-size: 24px;
         }
         
         /* Hero Section */
         .hero {
-            background: linear-gradient(to right, var(--primary), #3a2370);
-            color: var(--light);
-            padding: 150px 0 80px;
+            background: linear-gradient(to right, #1C0940, #3a2370);
+            color: #FFFFFF;
+            padding: 80px 0;
             text-align: center;
         }
         
         .hero h1 {
             font-size: 2.5rem;
             margin-bottom: 20px;
-            color: var(--light);
         }
         
         .hero p {
             font-size: 1.2rem;
             max-width: 800px;
             margin: 0 auto 30px;
-            font-family: 'Open Sans', Arial, sans-serif;
         }
         
         /* Benefits Section */
         .benefits {
+            padding: 80px 0;
             background-color: #f8f9fa;
-        }
-        
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
         }
         
         .benefits-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 30px;
+            margin-top: 50px;
         }
         
         .benefit-card {
-            background-color: var(--light);
+            background-color: #FFFFFF;
             padding: 30px;
             border-radius: 8px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
             text-align: center;
-            transition: transform 0.3s ease;
-        }
-        
-        .benefit-card:hover {
-            transform: translateY(-5px);
         }
         
         .benefit-card h3 {
+            color: #1C0940;
             margin: 20px 0;
         }
         
         .icon {
             font-size: 40px;
-            color: var(--accent);
+            color: #52C6CA;
         }
         
         /* Projects Section */
+        .projects {
+            padding: 80px 0;
+        }
+        
+        .projects h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
         .project-list {
             list-style-type: none;
             max-width: 800px;
@@ -171,36 +152,35 @@
             top: 0;
             width: 40px;
             height: 40px;
-            background-color: var(--accent);
-            color: var(--light);
+            background-color: #52C6CA;
+            color: #FFFFFF;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             font-weight: bold;
             font-size: 20px;
-            font-family: 'Tahoma', Verdana, sans-serif;
         }
         
         /* Form Section */
         .form-section {
-            background: linear-gradient(to right, var(--primary), #3a2370);
-            color: var(--light);
+            background: linear-gradient(to right, #1C0940, #3a2370);
+            color: #FFFFFF;
+            padding: 80px 0;
             text-align: center;
         }
         
         .form-container {
             max-width: 800px;
             margin: 0 auto;
-            background-color: var(--light);
+            background-color: #FFFFFF;
             padding: 40px;
             border-radius: 8px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-            color: var(--dark);
+            color: #1C0940;
         }
         
         .form-container h2 {
-            color: var(--primary);
             margin-bottom: 20px;
         }
         
@@ -217,7 +197,13 @@
         
         /* Testimonials */
         .testimonials {
+            padding: 80px 0;
             background-color: #f8f9fa;
+        }
+        
+        .testimonials h2 {
+            text-align: center;
+            margin-bottom: 50px;
         }
         
         .testimonial-grid {
@@ -227,7 +213,7 @@
         }
         
         .testimonial-card {
-            background-color: var(--light);
+            background-color: #FFFFFF;
             padding: 30px;
             border-radius: 8px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
@@ -236,47 +222,17 @@
         .testimonial-text {
             font-style: italic;
             margin-bottom: 20px;
-            position: relative;
-            padding: 0 20px;
-        }
-        
-        .testimonial-text:before {
-            content: "\"";
-            font-size: 60px;
-            color: var(--accent);
-            position: absolute;
-            left: -15px;
-            top: -20px;
-            opacity: 0.3;
-            font-family: 'Tahoma', Verdana, sans-serif;
         }
         
         .testimonial-author {
             font-weight: bold;
-            color: var(--primary);
-        }
-        
-        /* FAQ Section */
-        .faq-item {
-            margin-bottom: 20px;
-            border-bottom: 1px solid #eee;
-            padding-bottom: 20px;
-        }
-        
-        .faq-question {
-            font-weight: bold;
-            color: var(--primary);
-            margin-bottom: 10px;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            color: #1C0940;
         }
         
         /* Footer */
         footer {
-            background-color: var(--primary);
-            color: var(--light);
+            background-color: #1C0940;
+            color: #FFFFFF;
             padding: 40px 0;
             text-align: center;
         }
@@ -286,7 +242,7 @@
         }
         
         .footer-links a {
-            color: var(--accent);
+            color: #52C6CA;
             margin: 0 15px;
             text-decoration: none;
         }
@@ -307,14 +263,6 @@
             
             .form-container {
                 padding: 20px;
-            }
-            
-            section {
-                padding: 60px 0;
-            }
-            
-            .hero {
-                padding: 120px 0 60px;
             }
         }
     </style>
@@ -339,7 +287,7 @@
     <!-- USP Section -->
     <section class="benefits">
         <div class="container">
-            <h2 class="section-title">Why Learn Data Skills with Jacobisah?</h2>
+            <h2>Why Learn Data Skills with Jacobisah?</h2>
             <div class="benefits-grid">
                 <div class="benefit-card">
                     <div class="icon">🎯</div>
@@ -363,7 +311,7 @@
     <!-- Projects Preview Section -->
     <section class="projects">
         <div class="container">
-            <h2 class="section-title">What You'll Learn in This Free Guide</h2>
+            <h2>What You'll Learn in This Free Guide</h2>
             <ul class="project-list">
                 <li class="project-item">
                     <div class="project-number">1</div>
@@ -408,7 +356,7 @@
     <!-- Testimonials Section -->
     <section class="testimonials">
         <div class="container">
-            <h2 class="section-title">What Our Students Say</h2>
+            <h2>What Our Students Say</h2>
             <div class="testimonial-grid">
                 <div class="testimonial-card">
                     <p class="testimonial-text">"The project-based approach helped me understand how to apply Python and SQL to real business problems. I landed a data analyst role just 10 weeks after starting the program!"</p>
@@ -426,27 +374,6 @@
         </div>
     </section>
 
-    <!-- FAQ Section -->
-    <section class="faq">
-        <div class="container">
-            <h2 class="section-title">Frequently Asked Questions</h2>
-            <div class="faq-list">
-                <div class="faq-item">
-                    <div class="faq-question">Who is this guide for?</div>
-                    <div class="faq-answer">This guide is perfect for Nigerian students, graduates, and career switchers (20-45) who want to start their journey in data analysis. No prior experience is required.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">Do I need to install special software?</div>
-                    <div class="faq-answer">We'll guide you through installing free, open-source tools that are industry standard for data analysis.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">How long will it take to complete the projects?</div>
-                    <div class="faq-answer">Most beginners complete these projects in 2-3 weeks working part-time. The pace is up to you!</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Footer -->
     <footer>
         <div class="container">
@@ -459,15 +386,5 @@
             <p>© 2023 Jacobisah Programming Brand. All rights reserved.</p>
         </div>
     </footer>
-
-    <script>
-        // Simple JavaScript for FAQ functionality
-        document.querySelectorAll('.faq-question').forEach(question => {
-            question.addEventListener('click', () => {
-                const answer = question.nextElementSibling;
-                answer.style.display = answer.style.display === 'none' ? 'block' : 'none';
-            });
-        });
-    </script>
 </body>
 </html>
